@@ -1,9 +1,9 @@
-certifi==2026.10.23
-charset-normalizer==3.5.2
+certifi==2026.11.20
+charset-normalizer==3.5.3
 defusedxml==0.7.1
 idna==3.20
-python-dateutil==3.0.0
+python-dateutil==4.0.0
 requests==2.34.2
 six==1.17.0
 urllib3==2.8.0
-xxhash==4.0.2
+xxhash==4.1.0
